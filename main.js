@@ -1,0 +1,1 @@
+alert("condición de uso: ninguna")

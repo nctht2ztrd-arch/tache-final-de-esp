@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(71, 106, 130);
+    color: aliceblue;
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #5d87c5;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+.btn2 {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color :rgb(147, 147, 147);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+.bg-video {
+    width: 80px;   
+    height: auto;   
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+h2  {
+    position:absolute;
+    left: 60%;
+    top: 20%;
+    
+}
+
+
+
